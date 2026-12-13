@@ -1,2 +1,4 @@
 User-agent: *
+Allow: /trocdondeal-web/legal/
+Allow: /legal/
 Disallow: /
